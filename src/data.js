@@ -6,7 +6,7 @@ export const me = {
   email: 'sherlynkok@gmail.com',
   github: 'https://github.com/shr0914',
   linkedin: 'https://www.linkedin.com/in/sherlyn-kok/',
-  resume: '/resume.pdf', // in /public/resume.pdf
+  resume: '/myresume.pdf', // in /public/myresume.pdf
 }
 
 export const projects = [
